@@ -1,0 +1,246 @@
+@charset "utf-8";
+/* ====================
+  基本設定
+==================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ====================
+  全体スタイル
+==================== */
+body {
+  color: #222;
+  background-color: #fff;
+}
+
+/* ====================
+  ヘッダー
+==================== */
+header {
+  padding: 0 0 60px;
+  text-align: center;
+  width: 100%;
+  background: #f2f2f2 url("../img/260304_sl_ed_sudachi_hybrid_jp_2cankv_16by9_250ml_rgb_la.jpg") center top / cover no-repeat;
+}
+
+/* ロゴ */
+.logo {
+  background-color: #fff;
+  padding: 20px 0;
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 80px;
+}
+
+/* コピー全体 */
+.copy {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* コピー見出し */
+.copy h1 {
+  font-size: 36px;
+  color: #fffbfb;
+  line-height: 1.4;
+  margin-bottom: 32px;
+}
+
+/* コピー本文 */
+.copy p {
+  font-size: 16px;
+  color: #ffffff;
+  line-height: 1.75;
+  margin-bottom: 5px;
+}
+
+
+/* ====================
+  メインセクション
+==================== */
+section {
+  max-width: 1200px;
+  margin: 150px auto;
+}
+
+/*** セクション見出し ***/
+section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* セクション補足ラベル */
+.section-label {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* セクションタイトル */
+.section-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #000;
+}
+
+/*** ボタン ***/
+.btn-detail {
+  border: 2px solid #1571da;
+  background-color: #fff;
+  color: #1571da;
+  display: block;
+  width: 180px;
+  height: 50px;
+  margin: 40px auto 0;
+  padding: 0 40px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ボタンホバー時 */
+.btn-detail:hover {
+  background-color: #f0f7ff;
+}
+
+
+/* ====================
+  特徴セクション
+==================== */
+.reason-cards {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+  justify-content: center;
+}
+
+/*** 理由カード（共通スタイル） ***/
+.card-reason {
+  width: 380px;
+  min-height: 280px;
+  padding: 20px;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* 1枚目のカード（缶の画像） */
+.card-reason:nth-child(1) {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)),
+    url("img/gAVSlBE4upVhGbcpEnw6gP1yde4DYQYAYggvePULBAsNhZ3MiunnxTrh3pmfIL5zHu-jtbzNx7FTHWgH0G0AD-ZeZIhjfLwTbsuM3jJP63LhzrJqsUS8ZsMwzTrwJbonk5fklquoyx09IEkcXXbDRO_SsySf6UVkVIFviEzjv0mWCof636fj7Hmo0n0Uo-PW.jpg");
+  background-size: contain;
+  background-color: #f8f8f8;
+}
+
+/* 2枚目のカード（パソコン作業の画像） */
+.card-reason:nth-child(2) {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.75)),
+    url("img/0885u48MTBGtK1liMdY23PkqV-sT_GCTefgfZVGL-cuhgYNL_puh3WzAhB3pF2lVeN-AdEmXTJAJ9cM14Od72plKxRj3HTBrAJ7fUspbBX3u6ATc10hTMxD3H8hEVEP4JCK0Mjglk04EZmC-WFDmetonRntaiQY6fHQKnKOs8Qs.jpg");
+}
+
+/* 3枚目のカード（マウンテンバイクの画像） */
+.card-reason:nth-child(3) {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.75)),
+    url("img/p6ZGQPUW-e5xDm8nPN2rDo5KL8taFNi5v-FRxsTQa3YvgTA8YC-L3kRHAGRPnYCGxsrkH6AcDOJ__VmAthAj6rKSm980J3wUuTFDUvcapEDWXKVQloTKEddWyym-Sfc47kUy13is0mVN2Gmpsp4G3H0p4dS60yJ7jsGz2LdQvtQjCsdn24kkAMt_21C9GMBh.jpg");
+}
+
+/* 番号 */
+.card-reason-number {
+  font-size: 60px;
+  font-weight: bold;
+  color: #666;
+}
+
+/* 説明文 */
+.card-reason-text {
+  font-size: 18px;
+  font-weight: bold;
+  color: #000;
+  line-height: 1.5;
+}
+
+
+/* ====================
+  機能セクション
+==================== */
+.func-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px 30px;
+  margin-bottom: 40px;
+}
+
+/*** 機能カード ***/
+.card-func {
+  background: #f2f2f2;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+/* アイコン */
+.card-func-icon {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* テキスト領域 */
+.card-func-text {
+  flex: 1;
+}
+
+/* 機能タイトル */
+.card-func-text h3 {
+  font-size: 20px;
+  color: #1571da;
+  margin-bottom: 18px;
+}
+
+/* 機能説明 */
+.card-func-text p {
+  line-height: 1.75;
+}
+
+/* 大サイズカード */
+.card-func.large {
+  width: 585px;
+  padding: 30px 40px;
+}
+
+/* 小サイズカード */
+.card-func.small {
+  width: 380px;
+  padding: 40px;
+}
+
+/* 小サイズ用アイコン */
+.card-func.small .card-func-icon {
+  width: 100px;
+  height: 100px;
+}
+
+
+/* ====================
+  フッター
+==================== */
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 14px;
+}
